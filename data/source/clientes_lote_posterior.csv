@@ -1,0 +1,15 @@
+id_cliente,nombre,correo,ciudad,segmento,fecha_registro,fecha_actualizacion
+11000,Jon Yang,jon.yang@empresa.cr,San José,Retail,2025-10-06,2026-12-01
+11001,Eugene Huang,eugene.huang@correo.com,Alajuela,Premium,2025-10-06,2026-12-01
+11002,Ruben Torres,ruben.torres@correo.com,Alajuela,PYME,2025-10-06,2026-12-01
+11003,Christy Zhu,christy.zhu@correo.com,Cartago,Retail,2024-01-15,2026-12-01
+11004,Elizabeth Johnson,elizabeth.johnson@correo.com,Puntarenas,Corporativo,2025-10-06,2026-12-01
+11005,Julio Ruiz,julio.ruiz@correo.com,Liberia,Corporativo,2025-10-06,2026-11-01
+11015,Chloe Young,chloe.young@correo.com,Heredia,Retail,2026-11-20,2026-12-01
+11016,Wyatt Hill,wyatt.hill@correo.com,San Carlos,PYME,2026-11-25,2026-11-28
+11016,Wyatt Hill,wyatt.hill@empresa.cr,San Carlos,PYME,2026-11-25,2026-12-01
+ABC,Shannon Wang,shannon.wang@correo.com,Limón,Retail,2026-11-26,2026-12-01
+11018,Clarence Rai,clarence.rai-correo.com,Cartago,Retail,2026-11-26,2026-12-01
+11019,Luke Lal,luke.lal@correo.com,Heredia,VIP,2026-11-26,2026-12-01
+11020,,jordan.king@correo.com,San José,PYME,2026-11-27,2026-12-01
+11021,Ana Mora,ana.mora@correo.com,Alajuela,Retail,2026-11-31,2026-12-01

@@ -1,0 +1,16 @@
+id_cliente,nombre,correo,ciudad,segmento,fecha_registro,fecha_actualizacion
+11000, Jon Yang ,JON.YANG@correo.com,San José,Retail,2025-10-06,2026-11-01
+11001,Eugene Huang  ,eugene.huang@correo.com,Alajuela,retail,2025-10-06,2026-11-01
+11002,Ruben Torres,ruben.torres@correo.com, Heredia,PYME,2025-10-06,2026-11-01
+11003,Christy  Zhu,christy.zhu@correo.com,Cartago,Retail,2025-10-06,2026-11-01
+11004, Elizabeth Johnson,elizabeth.johnson@correo.com,San José,pyme,2025-10-06,2026-11-01
+11005,Julio Ruiz,julio.ruiz@correo.com,Liberia,Corporativo,2025-10-06,2026-11-01
+11006,Janet Alvarez,janet.alvarez@correo.com,Puntarenas,Retail,2025-10-06,2026-11-01
+11007,Marco Mehta,marco.mehta@correo.com,Limón,Premium,2025-10-06,2026-11-01
+11008,Rob Verhoff,rob.verhoff@correo.com,San Carlos,PYME,2025-10-06,2026-11-01
+11009,Shannon Carlson,shannon.carlson@correo.com,Heredia,Corporativo,2025-10-06,2026-11-01
+11010,Jacquelyn Suarez,jacquelyn.suarez@correo.com,Alajuela,Retail,2025-10-06,2026-11-01
+11011,Curtis Lu,curtis.lu@correo.com,Cartago,Premium,2025-10-06,2026-11-01
+11012,  Lauren Walker,lauren.walker@correo.com,San José,Retail,2025-10-06,2026-11-01
+11013, Ian  Jenkins ,ian.jenkins@correo.com,Liberia,PYME,2025-10-06,2026-11-01
+11014,Sydney Bennett,sydney.bennett@correo.com,Puntarenas,Corporativo,2025-10-06,2026-11-01
