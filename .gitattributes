@@ -1,0 +1,5 @@
+# Mantener los CSV y scripts con fin de linea LF
+*.csv text eol=lf
+*.sql text eol=crlf
+*.md  text
+*.png binary
